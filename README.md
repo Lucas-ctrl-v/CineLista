@@ -1,59 +1,100 @@
 # CineLista
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 22.3.0.
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
 
-## Development server
+## Sobre o projeto
 
-To start a local development server, run:
+O CineLista é uma aplicação web desenvolvida para o gerenciamento de um catálogo de filmes e séries.
 
-```bash
-ng serve
-```
+O projeto foi realizado durante a disciplina de Desenvolvimento Web Front-End do curso de Ciência da Computação da Universidade FUMEC, com o objetivo de aplicar os conhecimentos adquiridos em sala de aula.
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+## Funcionalidades
 
-## Code scaffolding
+- Login de usuários.
+- Controle de acesso às páginas.
+- Catálogo de filmes e séries.
+- Cadastro de novos títulos.
+- Visualização de informações detalhadas.
+- Edição e exclusão de títulos.
+- Organização por gênero, tipo e situação.
+- Interface estilizada com CSS e Bootstrap.
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+## Tecnologias utilizadas
 
-```bash
-ng generate component component-name
-```
+- Angular
+- TypeScript
+- HTML5
+- CSS3
+- Bootstrap
+- JSON Server
+- Node.js
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+## Como executar o projeto
 
-```bash
-ng generate --help
-```
+### Pré-requisitos
 
-## Building
+- Node.js
+- NPM
 
-To build the project run:
-
-```bash
-ng build
-```
-
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
-
-## Running unit tests
-
-To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use the following command:
-
-```bash
-ng test
-```
-
-## Running end-to-end tests
-
-For end-to-end (e2e) testing, run:
+### 1. Clone o repositório
 
 ```bash
-ng e2e
+git clone https://github.com/Lucas-ctrl-v/CineLista.git
+cd CineLista
 ```
 
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
+### 2. Instale as dependências
 
-## Additional Resources
+```bash
+npm install
+```
 
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+### 3. Inicie o JSON Server
+
+```bash
+npx json-server db.json
+```
+
+### 4. Inicie a aplicação Angular
+
+Em outro terminal, execute:
+
+```bash
+npx ng serve
+```
+
+Acesse a aplicação pelo navegador:
+
+http://localhost:4200
+
+## Objetivos de aprendizagem
+
+- Desenvolvimento de aplicações com Angular.
+- Componentização e reutilização de código.
+- Configuração de rotas e navegação.
+- Manipulação de formulários.
+- Utilização de serviços.
+- Implementação de operações CRUD.
+- Desenvolvimento e estilização de interfaces web.
+
+## Contexto acadêmico
+
+**Instituição:** Universidade FUMEC
+
+**Curso:** Ciência da Computação
+
+**Disciplina:** Desenvolvimento Web Front-End
+
+**Ano:** 2026
+
+## Autor
+
+**Lucas Vinícius Albuquerque Vieira**
+
+Estudante de Ciência da Computação e desenvolvedor em formação.
+
+[GitHub](https://github.com/Lucas-ctrl-v)
