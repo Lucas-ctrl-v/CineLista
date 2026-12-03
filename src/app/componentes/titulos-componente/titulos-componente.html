@@ -1,0 +1,54 @@
+<h1>Catálogo de títulos</h1>
+
+<p>Consulte os filmes e as séries cadastrados na CineLista.</p>
+
+<a routerLink="/inicio">Voltar ao início</a>
+<br>
+<a routerLink="/cadastro">Cadastrar novo título</a>
+
+<form (ngSubmit)="pesquisar()">
+  <div>
+    <label for="nomePesquisa">Pesquisar pelo nome completo:</label>
+    <input
+      type="text"
+      id="nomePesquisa"
+      name="nomePesquisa"
+      [(ngModel)]="nomePesquisa"
+    >
+  </div>
+
+  <button type="submit">
+    Pesquisar
+  </button>
+
+  <button type="button" (click)="limparPesquisa()">
+    Mostrar todos
+  </button>
+</form>
+
+@if (titulos.length > 0) {
+  @for (titulo of titulos; track titulo.id) {
+    <section>
+      <h2>{{ titulo.nome }}</h2>
+
+      @if (titulo.caminhoImagem) {
+        <img
+          class="titulo-imagem"
+          [src]="titulo.caminhoImagem"
+          alt="{{ titulo.nome }}"
+        >
+      }
+
+      <p>Tipo: {{ titulo.tipo }}</p>
+      <p>Gênero: {{ titulo.genero }}</p>
+      <p>Ano de lançamento: {{ titulo.anoLancamento }}</p>
+      <p>Situação: {{ titulo.situacao }}</p>
+
+      <button type="button" (click)="abrirDetalhes(titulo.id)">
+        Ver detalhes
+      </button>
+    </section>
+  }
+} @else {
+  <p>Nenhum título encontrado.</p>
+}

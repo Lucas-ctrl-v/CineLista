@@ -1,0 +1,59 @@
+{
+  "usuarios": [
+    {
+      "id": "1",
+      "nome": "Aluno CineLista",
+      "usuario": "aluno",
+      "senha": "1234"
+    },
+    {
+      "nome": "Lucas Vinícius",
+      "usuario": "lucasvavieira",
+      "senha": "144528",
+      "id": "vDBW7LhxnzQ"
+    }
+  ],
+  "titulos": [
+    {
+      "id": "1",
+      "nome": "Interestelar",
+      "tipo": "Filme",
+      "genero": "Ficção científica",
+      "anoLancamento": 2014,
+      "sinopse": "Uma equipe viaja pelo espaço em busca de um novo lugar para a humanidade.",
+      "caminhoImagem": ".//public/img/Interestelar.webp",
+      "situacao": "Quero assistir"
+    },
+    {
+      "id": "2",
+      "nome": "Duna",
+      "tipo": "Filme",
+      "genero": "Ficção científica",
+      "anoLancamento": 2021,
+      "sinopse": "Um jovem enfrenta desafios em um planeta importante para o futuro da humanidade.",
+      "caminhoImagem": ".//public/img/Duna.webp",
+      "situacao": "Quero assistir"
+    },
+    {
+      "id": "3",
+      "nome": "Breaking Bad",
+      "tipo": "Série",
+      "genero": "Drama",
+      "anoLancamento": 2008,
+      "sinopse": "Um professor de química passa a fabricar drogas após receber um diagnóstico grave.",
+      "caminhoImagem": ".//public/img/BreakingBad.webp",
+      "situacao": "Assistido"
+    },
+    {
+      "nome": "Oppenheimer",
+      "tipo": "Filme",
+      "genero": "Drama",
+      "anoLancamento": 2023,
+      "sinopse": "Oppenheimer acompanha a vida do físico J. Robert Oppenheimer, líder do Projeto Manhattan, mostrando sua ascensão científica, o desenvolvimento da bomba atômica e os dilemas morais e políticos que o assombram após a Segunda Guerra Mundial.",
+      "caminhoImagem": ".//public/img/Opnh.webp",
+      "situacao": "Quero assistir",
+      "id": "J3WrXn-AWAM"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

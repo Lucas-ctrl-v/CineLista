@@ -1,0 +1,91 @@
+<div class="card">
+  <div class="card-header">
+    <h1>Criar conta</h1>
+  </div>
+
+  <div class="card-body">
+    <p>Cadastre-se para acessar o CineLista.</p>
+
+    <form (ngSubmit)="cadastrarUsuario()" #meuForm="ngForm">
+      <div class="form-group">
+        <label for="nome">Nome:</label>
+        <input
+          type="text"
+          id="nome"
+          name="nome"
+          class="form-control"
+          [(ngModel)]="novoUsuario.nome"
+          required
+        >
+
+        @if (!novoUsuario.nome) {
+          <p>Preencha seu nome.</p>
+        }
+      </div>
+
+      <div class="form-group">
+        <label for="usuario">Usuário:</label>
+        <input
+          type="text"
+          id="usuario"
+          name="usuario"
+          class="form-control"
+          [(ngModel)]="novoUsuario.usuario"
+          required
+        >
+
+        @if (!novoUsuario.usuario) {
+          <p>Escolha um nome de usuário para entrar no site.</p>
+        }
+      </div>
+
+      <div class="form-group">
+        <label for="senha">Senha:</label>
+        <input
+          type="password"
+          id="senha"
+          name="senha"
+          class="form-control"
+          [(ngModel)]="novoUsuario.senha"
+          required
+        >
+
+        @if (!novoUsuario.senha) {
+          <p>Preencha sua senha.</p>
+        }
+      </div>
+
+      <div class="form-group">
+        <label for="confirmarSenha">Confirmar senha:</label>
+        <input
+          type="password"
+          id="confirmarSenha"
+          name="confirmarSenha"
+          class="form-control"
+          [(ngModel)]="confirmarSenha"
+          required
+        >
+
+        @if (!confirmarSenha) {
+          <p>Digite a senha novamente.</p>
+        } @else if (confirmarSenha != novoUsuario.senha) {
+          <p>As senhas estão diferentes.</p>
+        } @else {
+          <p>As senhas são iguais.</p>
+        }
+      </div>
+
+      <button
+        type="submit"
+        [disabled]="!meuForm.form.valid || confirmarSenha != novoUsuario.senha"
+      >
+        Cadastrar
+      </button>
+    </form>
+
+    <p>
+      Já possui cadastro?
+      <a routerLink="/login">Voltar ao login</a>
+    </p>
+  </div>
+</div>

@@ -1,0 +1,636 @@
+/* CineLista — folha de estilos da aplicação.
+   Bootstrap 5.3.8 utilizado na aula 12, App Carros. */
+@import url("https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css");
+
+/* Base */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: #f1f4f9;
+  color: #182a45;
+  font-family: "Segoe UI", Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.55;
+}
+
+app-root {
+  display: block;
+}
+
+h1, h2, p {
+  margin: 0;
+  overflow-wrap: break-word;
+}
+
+h1, h2 {
+  color: #14263f;
+  font-weight: 700;
+  line-height: 1.12;
+}
+
+h1 {
+  font-size: 38px;
+  letter-spacing: -1px;
+}
+
+h2 {
+  font-size: 25px;
+}
+
+p {
+  color: #455872;
+}
+
+a {
+  color: #214fae;
+}
+
+a:hover {
+  color: #113a87;
+}
+
+/* Navegação */
+app-menu-componente {
+  display: block;
+  background-color: #14263f;
+  border-bottom: 3px solid #598af3;
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  width: 92%;
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 12px 0;
+}
+
+nav a, nav button {
+  display: inline-block;
+  padding: 9px 15px;
+  border: 1px solid transparent;
+  border-radius: 7px;
+  color: #f5f8ff;
+  background-color: transparent;
+  font: inherit;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+nav a:hover, nav button:hover {
+  color: #ffffff;
+  background-color: #2a4262;
+}
+
+nav a[href$="/cadastro"] {
+  margin-left: auto;
+  border-color: #58708f;
+}
+
+nav button {
+  color: #c7d8ed;
+  cursor: pointer;
+}
+
+/* Ações compartilhadas */
+form button, .caixa-modal button, app-titulos-componente section button,
+app-inicio-componente > a, app-titulo-detalhe-componente a,
+app-titulos-componente > a[href$="/cadastro"] {
+  display: inline-block;
+  padding: 10px 17px;
+  border: 1px solid #245bce;
+  border-radius: 8px;
+  background-color: #245bce;
+  color: #ffffff;
+  font: inherit;
+  font-weight: 600;
+  line-height: 1.35;
+  text-align: center;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+form button:hover, .caixa-modal button:hover,
+app-inicio-componente > a:hover, app-titulo-detalhe-componente a:hover,
+app-titulos-componente > a[href$="/cadastro"]:hover {
+  background-color: #1949ac;
+  border-color: #1949ac;
+  color: #ffffff;
+}
+
+a:focus, button:focus, input:focus, select:focus, textarea:focus,
+app-usuario-cadastro-componente .form-control:focus {
+  outline: 3px solid #578af1;
+  outline-offset: 2px;
+}
+
+nav a:focus, nav button:focus {
+  outline-color: #acd1ff;
+}
+
+/* Login, criação de conta e página inicial */
+app-login-componente, app-usuario-cadastro-componente,
+app-inicio-componente, app-titulos-componente,
+app-titulo-detalhe-componente, app-titulo-cadastro-componente,
+app-titulo-edicao-componente {
+  display: block;
+  width: 92%;
+  max-width: 1080px;
+  margin: 40px auto 64px;
+}
+
+app-login-componente, app-usuario-cadastro-componente {
+  max-width: 460px;
+  margin-top: 54px;
+}
+
+app-login-componente, app-usuario-cadastro-componente > .card {
+  padding: 32px;
+  background-color: #ffffff;
+  border: 1px solid #d4dfea;
+  border-top: 5px solid #245bce;
+  border-radius: 14px;
+  box-shadow: 0 8px 24px rgba(21, 43, 75, 0.08);
+}
+
+app-usuario-cadastro-componente .card-header,
+app-usuario-cadastro-componente .card-body {
+  padding: 0;
+}
+
+app-usuario-cadastro-componente .card-header {
+  background-color: transparent;
+  border: 0;
+}
+
+app-login-componente h1, app-usuario-cadastro-componente h1 {
+  color: #204fae;
+}
+
+app-login-componente > p, app-usuario-cadastro-componente .card-body > p,
+app-titulos-componente > p {
+  margin: 10px 0 22px;
+}
+
+app-login-componente form > div, app-usuario-cadastro-componente .form-group {
+  margin-bottom: 16px;
+}
+
+app-login-componente form button, app-usuario-cadastro-componente form button {
+  width: 100%;
+  margin-top: 4px;
+}
+
+/* Quando o login falha, o aviso aparece entre o formulário e o convite de cadastro. */
+app-login-componente form + p:nth-last-of-type(2) {
+  margin: 16px 0 0;
+  padding: 10px 12px;
+  border-left: 3px solid #b03243;
+  color: #812332;
+  background-color: #fff0f1;
+}
+
+app-login-componente > p:last-child,
+app-usuario-cadastro-componente .card-body > p:last-child {
+  margin: 20px 0 0;
+  padding: 16px 0 0;
+  border-top: 1px solid #dce5f0;
+  text-align: center;
+}
+
+app-login-componente > p a, app-usuario-cadastro-componente .card-body > p a {
+  font-weight: 600;
+}
+
+app-inicio-componente {
+  min-height: 292px;
+  padding: 44px 365px 44px 44px;
+  background-color: #162c48;
+  background-image: url("/img/Interestelar.webp"), url("/img/Duna.webp"), url("/img/BreakingBad.webp");
+  background-repeat: no-repeat;
+  background-position: right 114px center, right 28px center, right 220px center;
+  background-size: 152px auto, 116px auto, 116px auto;
+  border-left: 6px solid #77abff;
+  border-radius: 16px;
+  box-shadow: 0 8px 24px rgba(21, 43, 75, 0.12);
+}
+
+app-inicio-componente h1 {
+  max-width: 620px;
+  color: #ffffff;
+  font-size: 46px;
+}
+
+app-inicio-componente > p {
+  max-width: 490px;
+  margin: 14px 0 26px;
+  color: #d7e6f8;
+  font-size: 18px;
+}
+
+app-inicio-componente > a {
+  margin: 0 8px 8px 0;
+  color: #13305b;
+  border-color: #c4ddff;
+  background-color: #c4ddff;
+}
+
+app-inicio-componente > a:hover {
+  color: #132943;
+  background-color: #ffffff;
+}
+
+app-inicio-componente > a + a {
+  color: #ffffff;
+  border-color: #7891b1;
+  background-color: #223c5c;
+}
+
+app-inicio-componente > a + a:hover {
+  background-color: #304e71;
+}
+
+/* Catálogo */
+app-titulos-componente > a[href$="/inicio"] {
+  float: left;
+  margin: 10px 8px 10px 0;
+  font-weight: 600;
+}
+
+app-titulos-componente > br {
+  display: none;
+}
+
+app-titulos-componente > a[href$="/cadastro"] {
+  display: block;
+  width: fit-content;
+  max-width: 100%;
+  margin: 0 0 20px auto;
+}
+
+/* Pesquisa por nome no catálogo */
+app-titulos-componente > form {
+  clear: both;
+  margin: 0 0 20px;
+}
+
+app-titulos-componente > form button {
+  min-height: 43px;
+  margin: auto 0 0;
+}
+
+app-titulos-componente section {
+  display: inline-block;
+  vertical-align: top;
+  width: 49%;
+  margin: 0 0 18px;
+  padding: 21px;
+  background-color: #ffffff;
+  border: 1px solid #d3dfea;
+  border-radius: 12px;
+  box-shadow: 0 3px 10px rgba(21, 43, 75, 0.06);
+}
+
+/* Em cada par de cartões, o primeiro deixa espaço para o segundo. */
+app-titulos-componente section:nth-of-type(odd) {
+  margin-right: 1.4%;
+}
+
+app-titulos-componente section h2 {
+  padding-bottom: 12px;
+  margin-bottom: 14px;
+  border-bottom: 1px solid #e2e9f1;
+}
+
+.titulo-imagem, app-titulo-detalhe-componente img {
+  float: right;
+  display: block;
+  width: 132px;
+  max-width: 32%;
+  height: auto;
+  margin: 0 0 10px 16px;
+  border-radius: 7px;
+  box-shadow: 0 3px 9px rgba(20, 38, 63, 0.16);
+}
+
+app-titulos-componente section p {
+  margin: 0 0 5px;
+}
+
+app-titulos-componente section p:last-of-type {
+  display: inline-block;
+  margin: 4px 0 12px;
+  padding: 3px 10px;
+  border-radius: 15px;
+  background-color: #eaf2ff;
+  color: #204e92;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+app-titulos-componente section button {
+  display: block;
+  padding: 8px 14px;
+  color: #204fae;
+  border-color: #bacdec;
+  background-color: #f3f7ff;
+}
+
+app-titulos-componente section button:hover {
+  color: #153e90;
+  border-color: #799bd4;
+  background-color: #e4efff;
+}
+
+app-titulos-componente > p:last-child {
+  clear: both;
+  padding: 20px;
+  border: 1px dashed #aebed4;
+  border-radius: 9px;
+  text-align: center;
+}
+
+/* Ficha do filme ou série */
+app-titulo-detalhe-componente {
+  max-width: 860px;
+  overflow: auto;
+  padding: 30px;
+  background-color: #ffffff;
+  border: 1px solid #d3dfea;
+  border-top: 5px solid #245bce;
+  border-radius: 14px;
+}
+
+app-titulo-detalhe-componente h1 {
+  margin-bottom: 20px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid #dce5f0;
+}
+
+app-titulo-detalhe-componente img {
+  width: 168px;
+  margin-left: 24px;
+}
+
+app-titulo-detalhe-componente p {
+  margin-bottom: 8px;
+}
+
+app-titulo-detalhe-componente p:nth-last-of-type(2),
+app-titulo-detalhe-componente p:last-of-type {
+  display: inline-block;
+  margin: 14px 6px 0 0;
+}
+
+/* Cadastro e edição */
+app-titulo-cadastro-componente, app-titulo-edicao-componente {
+  max-width: 800px;
+}
+
+app-titulos-componente > form,
+app-titulo-cadastro-componente form, app-titulo-edicao-componente form {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 17px;
+  padding: 26px;
+  border: 1px solid #d3dfea;
+  border-radius: 12px;
+  background-color: #ffffff;
+  box-shadow: 0 3px 10px rgba(21, 43, 75, 0.06);
+}
+
+app-titulo-cadastro-componente form, app-titulo-edicao-componente form {
+  margin-top: 22px;
+}
+
+app-titulos-componente > form > div,
+app-titulo-cadastro-componente form > div,
+app-titulo-edicao-componente form > div {
+  flex: 1 1 47%;
+  min-width: 0;
+}
+
+/* A sinopse é o quinto campo dos dois formulários. */
+app-titulo-cadastro-componente form > div:nth-of-type(5),
+app-titulo-edicao-componente form > div:nth-of-type(5) {
+  flex-basis: 100%;
+}
+
+label {
+  display: block;
+  margin-bottom: 5px;
+  color: #213957;
+  font-weight: 600;
+}
+
+input, select, textarea, app-usuario-cadastro-componente .form-control {
+  display: block;
+  width: 100%;
+  min-width: 0;
+  min-height: 43px;
+  padding: 9px 11px;
+  border: 1px solid #a9b9cd;
+  border-radius: 7px;
+  background-color: #ffffff;
+  color: #172940;
+  font: inherit;
+  line-height: 1.4;
+}
+
+textarea {
+  min-height: 90px;
+  resize: vertical;
+}
+
+input[type="file"] {
+  padding: 7px;
+  background-color: #f5f8fc;
+}
+
+input.ng-invalid.ng-touched, select.ng-invalid.ng-touched {
+  border-color: #af3447;
+}
+
+/* Mensagens de preenchimento logo abaixo do campo correspondente. */
+app-login-componente form > div > p,
+app-usuario-cadastro-componente .form-group > p,
+app-titulo-cadastro-componente form > div > p,
+app-titulo-edicao-componente form > div > p {
+  margin: 5px 0 0;
+  color: #455872;
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+form button[type="button"], .caixa-modal button,
+app-titulo-detalhe-componente a[href$="/titulos"] {
+  color: #314762;
+  background-color: #ffffff;
+  border-color: #aebed0;
+}
+
+form button[type="button"]:hover, .caixa-modal button:hover,
+app-titulo-detalhe-componente a[href$="/titulos"]:hover {
+  color: #20354f;
+  background-color: #eaf0f8;
+  border-color: #8a9eb7;
+}
+
+/* A exclusão é a última ação no formulário de edição e na confirmação. */
+app-titulo-edicao-componente form button:last-child {
+  margin-left: auto;
+  color: #972b3c;
+  background-color: #fff7f7;
+  border-color: #d7a3ac;
+}
+
+app-titulo-edicao-componente form button:last-child:hover {
+  background-color: #ffe5e8;
+}
+
+form button:disabled, form button:disabled:hover {
+  color: #526277;
+  border-color: #d8e0e9;
+  background-color: #e0e6ee;
+  cursor: not-allowed;
+}
+
+/* Janela de confirmação que já existe na tela de edição */
+.fundo-modal {
+  z-index: 10;
+}
+
+.fundo-modal .caixa-modal {
+  max-height: 90%;
+  overflow: auto;
+  border-top: 5px solid #ac3547;
+  box-shadow: 0 12px 40px rgba(14, 30, 52, 0.26);
+}
+
+.caixa-modal p {
+  margin: 12px 0 18px;
+}
+
+.caixa-modal button {
+  margin: 0 6px 6px 0;
+}
+
+.caixa-modal button:last-child {
+  color: #ffffff;
+  border-color: #a42f40;
+  background-color: #a42f40;
+}
+
+.caixa-modal button:last-child:hover {
+  background-color: #852435;
+}
+
+/* Celular e janelas estreitas */
+@media (max-width: 767px) {
+  nav {
+    gap: 3px;
+    padding: 8px 0;
+  }
+
+  nav a, nav button {
+    padding: 8px 10px;
+  }
+
+  nav a[href$="/cadastro"] {
+    margin-left: 0;
+  }
+
+  app-login-componente, app-usuario-cadastro-componente,
+  app-inicio-componente, app-titulos-componente,
+  app-titulo-detalhe-componente, app-titulo-cadastro-componente,
+  app-titulo-edicao-componente {
+    margin-top: 24px;
+  }
+
+  h1 {
+    font-size: 30px;
+  }
+
+  app-login-componente, app-usuario-cadastro-componente > .card,
+  app-titulo-detalhe-componente {
+    padding: 20px;
+  }
+
+  app-inicio-componente {
+    min-height: 0;
+    padding: 24px 18px;
+    background-image: url("/img/Interestelar.webp");
+    background-position: right 18px top 24px;
+    background-size: 74px auto;
+  }
+
+  app-inicio-componente h1, app-inicio-componente > p {
+    margin-right: 88px;
+  }
+
+  app-inicio-componente h1 {
+    font-size: 32px;
+  }
+
+  app-inicio-componente > p {
+    font-size: 16px;
+  }
+
+  app-titulos-componente section,
+  app-titulos-componente section:nth-of-type(odd) {
+    width: 100%;
+    margin-right: 0;
+    padding: 17px;
+  }
+
+  app-titulo-detalhe-componente img {
+    margin-left: 12px;
+  }
+
+  app-titulos-componente > form,
+  app-titulo-cadastro-componente form, app-titulo-edicao-componente form {
+    gap: 13px;
+    padding: 18px;
+  }
+
+  app-titulos-componente > form > div,
+  app-titulo-cadastro-componente form > div,
+  app-titulo-edicao-componente form > div {
+    flex-basis: 100%;
+  }
+
+  app-titulo-edicao-componente form button:last-child {
+    margin-left: 0;
+  }
+}
+
+@media (max-width: 480px) {
+  nav {
+    width: 96%;
+    justify-content: space-between;
+    gap: 0;
+  }
+
+  nav a, nav button {
+    padding: 10px 5px;
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 380px) {
+  app-titulos-componente > a[href$="/inicio"] {
+    float: none;
+    display: inline-block;
+    margin-top: 0;
+  }
+
+  app-titulos-componente > a[href$="/cadastro"] {
+    margin-left: 0;
+  }
+}

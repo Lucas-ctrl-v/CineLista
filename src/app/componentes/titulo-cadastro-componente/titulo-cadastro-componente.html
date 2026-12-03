@@ -1,0 +1,112 @@
+<h1>Cadastrar título</h1>
+
+<form (ngSubmit)="salvarTitulo()" #meuForm="ngForm">
+  <div>
+    <label for="nome">Nome:</label>
+    <input
+      type="text"
+      id="nome"
+      name="nome"
+      [(ngModel)]="titulo.nome"
+      required
+    >
+
+    @if (!titulo.nome) {
+      <p>Preencha o nome do título.</p>
+    } @else {
+      <p>Nome preenchido.</p>
+    }
+  </div>
+
+  <div>
+    <label for="tipo">Tipo:</label>
+    <select
+      id="tipo"
+      name="tipo"
+      [(ngModel)]="titulo.tipo"
+      required
+    >
+      <option value="Filme">Filme</option>
+      <option value="Série">Série</option>
+    </select>
+  </div>
+
+  <div>
+    <label for="genero">Gênero:</label>
+    <input
+      type="text"
+      id="genero"
+      name="genero"
+      [(ngModel)]="titulo.genero"
+      required
+    >
+
+    @if (!titulo.genero) {
+      <p>Preencha o gênero do título.</p>
+    } @else {
+      <p>Gênero preenchido.</p>
+    }
+  </div>
+
+  <div>
+    <label for="anoLancamento">Ano de lançamento:</label>
+    <input
+      type="number"
+      id="anoLancamento"
+      name="anoLancamento"
+      [(ngModel)]="titulo.anoLancamento"
+      required
+    >
+
+    @if (titulo.anoLancamento > 0) {
+      <p>Ano preenchido.</p>
+    } @else {
+      <p>Informe um ano de lançamento maior que zero.</p>
+    }
+  </div>
+
+  <div>
+    <label for="sinopse">Sinopse:</label>
+    <textarea
+      id="sinopse"
+      name="sinopse"
+      [(ngModel)]="titulo.sinopse"
+    ></textarea>
+  </div>
+
+  <div>
+    <label for="imagem">Selecionar imagem:</label>
+    <input
+      type="file"
+      id="imagem"
+      name="imagem"
+      (change)="carregarImagem($event)"
+      accept="image/*"
+    >
+  </div>
+
+  <div>
+    <label for="situacao">Situação:</label>
+    <select
+      id="situacao"
+      name="situacao"
+      [(ngModel)]="titulo.situacao"
+      required
+    >
+      <option value="Quero assistir">Quero assistir</option>
+      <option value="Assistindo">Assistindo</option>
+      <option value="Assistido">Assistido</option>
+    </select>
+  </div>
+
+  <button
+    type="submit"
+    [disabled]="!meuForm.form.valid || !(titulo.anoLancamento > 0)"
+  >
+    Salvar
+  </button>
+
+  <button type="button" (click)="cancelarCadastro()">
+    Cancelar
+  </button>
+</form>

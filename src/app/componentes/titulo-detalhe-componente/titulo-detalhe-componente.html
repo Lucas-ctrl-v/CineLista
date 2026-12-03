@@ -1,0 +1,20 @@
+@if (permitido) {
+  <h1>{{ titulo.nome }}</h1>
+
+  @if (titulo.caminhoImagem) {
+    <img
+      [src]="titulo.caminhoImagem"
+      alt="{{ titulo.nome }}"
+      width="250"
+    >
+  }
+
+  <p>Tipo: {{ titulo.tipo }}</p>
+  <p>Gênero: {{ titulo.genero }}</p>
+  <p>Ano de lançamento: {{ titulo.anoLancamento }}</p>
+  <p>Situação: {{ titulo.situacao }}</p>
+  <p>Sinopse: {{ titulo.sinopse }}</p>
+
+  <p><a routerLink="/edicao">Editar</a></p>
+  <p><a routerLink="/titulos">Voltar ao catálogo</a></p>
+}

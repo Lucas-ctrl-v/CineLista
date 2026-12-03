@@ -1,0 +1,48 @@
+<h1>CineLista</h1>
+
+<p>Organize os filmes e séries que você deseja assistir ou já assistiu.</p>
+
+<form (ngSubmit)="entrar()" #meuForm="ngForm">
+  <div>
+    <label for="usuario">Usuário:</label>
+    <input
+      type="text"
+      id="usuario"
+      name="usuario"
+      [(ngModel)]="usuario"
+      required
+    >
+
+    @if (!usuario) {
+      <p>Preencha o usuário.</p>
+    }
+  </div>
+
+  <div>
+    <label for="senha">Senha:</label>
+    <input
+      type="password"
+      id="senha"
+      name="senha"
+      [(ngModel)]="senha"
+      required
+    >
+
+    @if (!senha) {
+      <p>Preencha a senha.</p>
+    }
+  </div>
+
+  <button type="submit" [disabled]="!meuForm.form.valid">
+    Entrar
+  </button>
+</form>
+
+@if (mostrarErro) {
+  <p>Usuário ou senha inválidos.</p>
+}
+
+<p>
+  Não possui cadastro?
+  <a routerLink="/cadastro-usuario">Criar conta</a>
+</p>
