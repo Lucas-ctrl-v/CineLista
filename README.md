@@ -22,6 +22,30 @@ O projeto foi realizado durante a disciplina de Desenvolvimento Web Front-End do
 - Edição e exclusão de títulos.
 - Organização por gênero, tipo e situação.
 - Interface estilizada com CSS e Bootstrap.
+## Screenshots
+
+### Catálogo de filmes e séries
+
+<p align="center">
+  <img src="Screenshots/Catalogo.png" width="95%">
+</p>
+
+### Acesso e navegação
+
+| Tela de login | Criar conta |
+|:---:|:---:|
+| ![Login](Screenshots/TelaLogin.png) | ![Criar conta](Screenshots/CriarContaa.png) |
+
+| Página inicial | Detalhes do título |
+|:---:|:---:|
+| ![Inicio](Screenshots/InicialPage.png) | ![Detalhes](Screenshots/DetalhesTitulo.png) |
+
+### Gerenciamento de títulos
+
+| Cadastro de título | Edição de título |
+|:---:|:---:|
+| ![Cadastro](Screenshots/CadastroTitulo.png) | ![Edicao](Screenshots/EdicaoTitulo.png) |
+
 
 ## Tecnologias utilizadas
 
